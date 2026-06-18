@@ -187,33 +187,32 @@ export const footerSocialLinks = [
 ];
 
 export const projects = [
-  {
-    title: "E-Commerce Platform",
-    description:
-      "A full-stack e-commerce solution with real-time inventory, payment processing, and admin dashboard.",
-    image: "/images/p1.jpg",
-    techStack: ["Next.js", "TypeScript", "Stripe", "MongoDB"],
-    demoUrl: "https://example.com",
-    githubUrl: "https://github.com",
-  },
-  {
-    title: "Task Management App",
-    description:
-      "Collaborative project management tool with real-time updates, Kanban boards, and team analytics.",
-    image: "/images/p2.jpg",
-    techStack: ["React", "Node.js", "Socket.io", "PostgreSQL"],
-    demoUrl: "https://example.com",
-    githubUrl: "https://github.com",
-  },
-  {
-    title: "AI Content Generator",
-    description:
-      "GPT-powered content creation platform for marketers with templates and workflow automation.",
-    image: "/images/p3.jpg",
-    techStack: ["React", "Python", "OpenAI", "FastAPI"],
-    demoUrl: "https://example.com",
-    githubUrl: "https://github.com",
-  }
+ {
+  title: "Movie Trailers & Watchlist",
+  description: "A curated movie explorer featuring advanced filtering, real-time search, interactive trailers, and a personalized watchlist with fluid infinite scrolling.",
+  image: "/images/p5.jpg",
+  techStack: ["React", "JavaScript", "Tailwind CSS", "Netlify"],
+  demoUrl: "https://tranquil-florentine-621fe4.netlify.app/", 
+  githubUrl: "https://github.com/swati78-tech/movie-watchlist",
+},
+  // {
+  //   title: "Task Management App",
+  //   description:
+  //     "Collaborative project management tool with real-time updates, Kanban boards, and team analytics.",
+  //   image: "/images/p2.jpg",
+  //   techStack: ["React", "Node.js", "Socket.io", "PostgreSQL"],
+  //   demoUrl: "https://example.com",
+  //   githubUrl: "https://github.com",
+  // },
+  // {
+  //   title: "AI Content Generator",
+  //   description:
+  //     "GPT-powered content creation platform for marketers with templates and workflow automation.",
+  //   image: "/images/p3.jpg",
+  //   techStack: ["React", "Python", "OpenAI", "FastAPI"],
+  //   demoUrl: "https://example.com",
+  //   githubUrl: "https://github.com",
+  // }
 ];
 
 export const skillCategories = [
